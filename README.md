@@ -3,6 +3,9 @@
 
 # flyway-core-slim
 
+> [!IMPORTANT]
+> As of Flyway 12.11+ this is no longer needed.
+
 A overlay for [``flyway-core``](https://github.com/flyway/flyway) to exclude [unused things](https://github.com/flyway/flyway/issues/3893).
 
 Details about exclusions are available in the [changelogs](./CHANGELOG.md).
