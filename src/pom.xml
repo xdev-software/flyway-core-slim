@@ -4,62 +4,10 @@
 	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
 	<modelVersion>4.0.0</modelVersion>
 
-<<<<<<<< HEAD:flyway-core-slim/pom.xml
-	<groupId>software.xdev</groupId>
-	<artifactId>flyway-core-slim</artifactId>
-	<version>2.0.1-SNAPSHOT</version>
-	<packaging>jar</packaging>
-
-	<name>flyway-core-slim</name>
-	<description>flyway-core-slim</description>
-	<url>https://github.com/xdev-software/flyway-core-slim</url>
-
-	<scm>
-		<url>https://github.com/xdev-software/flyway-core-slim</url>
-		<connection>scm:git:https://github.com/xdev-software/flyway-core-slim.git</connection>
-	</scm>
-
-	<inceptionYear>2024</inceptionYear>
-
-	<organization>
-		<name>XDEV Software</name>
-		<url>https://xdev.software</url>
-	</organization>
-
-	<developers>
-		<developer>
-			<name>XDEV Software</name>
-			<organization>XDEV Software</organization>
-			<url>https://xdev.software</url>
-		</developer>
-	</developers>
-
-	<licenses>
-		<license>
-			<name>Apache-2.0</name>
-			<url>https://www.apache.org/licenses/LICENSE-2.0.txt</url>
-			<distribution>repo</distribution>
-		</license>
-	</licenses>
-
-	<properties>
-		<javaVersion>17</javaVersion>
-		<maven.compiler.release>${javaVersion}</maven.compiler.release>
-
-		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-		<project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
-
-		<flyway.version>11.14.1</flyway.version>
-		<testcontainers.version>2.0.4</testcontainers.version>
-
-		<!-- by default run no tests as Docker is required -->
-		<skipTests>true</skipTests>
-	</properties>
-========
 	<parent>
 		<groupId>software.xdev</groupId>
 		<artifactId>root</artifactId>
-		<version>1.0.0-SNAPSHOT</version>
+		<version>2.0.1-SNAPSHOT</version>
 	</parent>
 
 	<artifactId>src</artifactId>
@@ -68,70 +16,6 @@
 	<modules>
 		<module>template-placeholder</module>
 	</modules>
->>>>>>>> origin/update-from-template-github_com_xdev-software_standard-maven-template_master:src/pom.xml
-
-	<dependencies>
-		<dependency>
-			<groupId>org.flywaydb</groupId>
-			<artifactId>flyway-core</artifactId>
-			<version>${flyway.version}</version>
-			<exclusions>
-				<!-- Never used -->
-				<exclusion>
-					<groupId>com.fasterxml.jackson.dataformat</groupId>
-					<artifactId>*</artifactId>
-				</exclusion>
-				<exclusion>
-					<groupId>com.fasterxml.jackson.core</groupId>
-					<artifactId>*</artifactId>
-				</exclusion>
-			</exclusions>
-		</dependency>
-
-		<!-- Tests -->
-		<dependency>
-			<groupId>org.junit.jupiter</groupId>
-			<artifactId>junit-jupiter</artifactId>
-			<version>6.0.3</version>
-			<scope>test</scope>
-		</dependency>
-		<dependency>
-			<groupId>org.slf4j</groupId>
-			<artifactId>slf4j-simple</artifactId>
-			<version>2.0.17</version>
-			<scope>test</scope>
-		</dependency>
-		<dependency>
-			<groupId>org.flywaydb</groupId>
-			<artifactId>flyway-mysql</artifactId>
-			<version>${flyway.version}</version>
-			<scope>test</scope>
-		</dependency>
-		<dependency>
-			<groupId>software.xdev</groupId>
-			<artifactId>testcontainers-junit4-mock</artifactId>
-			<version>1.0.2</version>
-			<scope>test</scope>
-		</dependency>
-		<dependency>
-			<groupId>org.testcontainers</groupId>
-			<artifactId>testcontainers</artifactId>
-			<version>${testcontainers.version}</version>
-			<scope>test</scope>
-		</dependency>
-		<dependency>
-			<groupId>org.testcontainers</groupId>
-			<artifactId>testcontainers-mariadb</artifactId>
-			<version>${testcontainers.version}</version>
-			<scope>test</scope>
-		</dependency>
-		<dependency>
-			<groupId>org.mariadb.jdbc</groupId>
-			<artifactId>mariadb-java-client</artifactId>
-			<version>3.5.7</version>
-			<scope>test</scope>
-		</dependency>
-	</dependencies>
 
 	<build>
 		<pluginManagement>
@@ -246,24 +130,10 @@
 					</execution>
 				</executions>
 			</plugin>
-
-			<plugin>
-				<groupId>org.apache.maven.plugins</groupId>
-				<artifactId>maven-surefire-plugin</artifactId>
-				<version>3.5.5</version>
-				<configuration>
-					<skipTests>${skipTests}</skipTests>
-				</configuration>
-			</plugin>
 		</plugins>
 	</build>
 	<profiles>
 		<profile>
-<<<<<<<< HEAD:flyway-core-slim/pom.xml
-			<id>run-integration-tests</id>
-			<properties>
-				<skipTests>false</skipTests>
-========
 			<id>do-not-publish-this</id>
 			<activation>
 				<file>
@@ -329,7 +199,6 @@
 			<id>pmd</id>
 			<properties>
 				<license.skip>true</license.skip>
->>>>>>>> origin/update-from-template-github_com_xdev-software_standard-maven-template_master:src/pom.xml
 			</properties>
 		</profile>
 		<profile>

@@ -13,7 +13,6 @@
 
 	<modules>
 		<module>src</module>
-		<module>demos</module>
 	</modules>
 
 	<properties>
