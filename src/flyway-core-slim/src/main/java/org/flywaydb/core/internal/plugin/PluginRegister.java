@@ -43,8 +43,6 @@ public class PluginRegister
 		"org.flywaydb.core.internal.configuration.extensions.DeployScriptFilenameConfigurationExtension",
 		// Publishing
 		"org.flywaydb.core.internal.publishing",
-		// PROPRIETARY
-		"org.flywaydb.core.internal.proprietaryStubs",
 		// Integrated databases
 		"org.flywaydb.core.internal.database",
 		// CLEAN COMMAND is extremely dangerous and can destroy the complete database

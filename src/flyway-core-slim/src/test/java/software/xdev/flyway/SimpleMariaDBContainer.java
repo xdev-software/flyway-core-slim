@@ -22,11 +22,9 @@ import org.testcontainers.utility.DockerImageName;
 @SuppressWarnings("java:S2160") // Nothing else to compare
 public class SimpleMariaDBContainer extends MariaDBContainer
 {
-	public static final int MAJOR_VERSION = 11;
-	
 	public SimpleMariaDBContainer()
 	{
-		super(DockerImageName.parse("mariadb:" + MAJOR_VERSION));
+		super(DockerImageName.parse("mariadb:lts"));
 		
 		// (31.03.2022 AB)NOTE: https://github.com/testcontainers/testcontainers-java/issues/914
 		// Do not mount the volume!

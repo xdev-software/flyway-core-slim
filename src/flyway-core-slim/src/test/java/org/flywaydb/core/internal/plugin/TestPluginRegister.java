@@ -34,7 +34,6 @@ import org.flywaydb.core.internal.NullFlywayTelemetryManager;
 import org.flywaydb.core.internal.configuration.resolvers.EnvironmentProvisionerNone;
 import org.flywaydb.core.internal.configuration.resolvers.EnvironmentVariableResolver;
 import org.flywaydb.core.internal.configuration.resolvers.PlaceholderPropertyResolver;
-import org.flywaydb.core.internal.jdbc.ErrorOverrideInitializerStub;
 import org.flywaydb.core.internal.resource.CoreResourceTypeProvider;
 import org.flywaydb.core.internal.scanner.classpath.ClasspathLocationHandlerImpl;
 import org.flywaydb.core.internal.scanner.filesystem.FilesystemLocationHandler;
@@ -68,7 +67,6 @@ class TestPluginRegister
 			MySQLDatabaseType.class,
 			MariaDBDatabaseType.class,
 			ClasspathLocationHandlerImpl.class,
-			ErrorOverrideInitializerStub.class,
 			FilesystemLocationHandler.class);
 		
 		assertAll(
