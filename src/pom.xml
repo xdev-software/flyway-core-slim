@@ -14,7 +14,7 @@
 	<packaging>pom</packaging>
 
 	<modules>
-		<module>template-placeholder</module>
+		<module>flyway-core-slim</module>
 	</modules>
 
 	<build>

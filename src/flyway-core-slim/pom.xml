@@ -10,10 +10,10 @@
 		<version>1.0.0-SNAPSHOT</version>
 	</parent>
 	
-	<artifactId>template-placeholder</artifactId>
+	<artifactId>flyway-core-slim</artifactId>
 	<packaging>jar</packaging>
 
-	<name>template-placeholder</name>
-	<description>template-placeholder</description>
+	<name>flyway-core-slim</name>
+	<description>flyway-core-slim</description>
 
 </project>
